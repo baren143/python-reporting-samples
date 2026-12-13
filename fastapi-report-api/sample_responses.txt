@@ -1,0 +1,20 @@
+GET /summary?start=2026-12-01&end=2026-12-07
+{
+  "from": "2026-12-01",
+  "to": "2026-12-07",
+  "units": 578,
+  "revenue": 115568,
+  "by_item": {
+    "Item A": 13320,
+    "Item B": 37250,
+    "Item C": 50673,
+    "Item D": 14325
+  }
+}
+GET /daily/2026-12-13
+{
+  "date": "2026-12-13",
+  "units": 103,
+  "revenue": 20808,
+  "low_stock": []
+}
