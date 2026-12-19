@@ -1,0 +1,7 @@
+Scanned /tmp/demo1218b/data
+  files found:     9
+  hashed:          9
+  unchanged:       0
+  skipped:         0
+  errors:          0
+  removed from db: 0

@@ -1,0 +1,25 @@
+FILE INTEGRITY REPORT
+============================================================
+Generated:             2026-12-18T09:31:17+00:00
+Last scanned folder:   /tmp/demo1218b/data
+Total files scanned:   9
+Total storage size:    17.0 MB (17860014 bytes)
+Duplicate groups:      3
+Wasted storage:        8.8 MB (9180000 bytes)
+Errors in last scan:   0
+
+Group 1: 3 copies of 2.3 MB, wasting 4.6 MB
+  SHA-256: c9e5734d88f82f42c53fab552511c61a3f0edd69038ad5ea4efa010442b3d4db
+  - /tmp/demo1218b/data/backup/photos/beach (1).jpg
+  - /tmp/demo1218b/data/backup/photos/beach.jpg
+  - /tmp/demo1218b/data/photos/2025/beach.jpg
+
+Group 2: 2 copies of 4.0 MB, wasting 4.0 MB
+  SHA-256: 0c96e66b880363a7dd3a28bdd221a7da53d12936c6c6be46f99d45cb74b9d46b
+  - /tmp/demo1218b/data/backup/track01.mp3
+  - /tmp/demo1218b/data/music/track01.mp3
+
+Group 3: 2 copies of 175.8 KB, wasting 175.8 KB
+  SHA-256: 38b267f0a3ae347ef67f3bd3eb9fa99bc23b9ccfaf514c2a06a2389c261b066a
+  - /tmp/demo1218b/data/documents/invoice_march.pdf
+  - /tmp/demo1218b/data/documents/invoice_march_copy.pdf

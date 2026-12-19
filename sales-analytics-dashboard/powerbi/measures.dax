@@ -1,0 +1,21 @@
+// Paste each measure into Power BI: Modeling > New measure. Table: fact_sales.
+Total Revenue = SUM ( fact_sales[sales_amount] )
+Total Orders = DISTINCTCOUNT ( fact_sales[order_id] )
+Units Sold = SUM ( fact_sales[quantity] )
+Customers = DISTINCTCOUNT ( fact_sales[customer_id] )
+Avg Order Value = DIVIDE ( [Total Revenue], [Total Orders] )
+Avg Discount % = AVERAGE ( fact_sales[discount_pct] )
+
+Revenue LY = CALCULATE ( [Total Revenue], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+Revenue YoY % = DIVIDE ( [Total Revenue] - [Revenue LY], [Revenue LY] )
+Revenue MTD = TOTALMTD ( [Total Revenue], dim_date[date] )
+Revenue YTD = TOTALYTD ( [Total Revenue], dim_date[date] )
+Revenue 3M Rolling = CALCULATE ( [Total Revenue], DATESINPERIOD ( dim_date[date], MAX ( dim_date[date] ), -3, MONTH ) )
+
+Revenue Share % = DIVIDE ( [Total Revenue], CALCULATE ( [Total Revenue], ALL ( dim_product ) ) )
+Product Rank = RANKX ( ALL ( dim_product[product] ), [Total Revenue], , DESC, DENSE )
+
+Repeat Customers =
+VAR c = SUMMARIZE ( fact_sales, fact_sales[customer_id], "orders", DISTINCTCOUNT ( fact_sales[order_id] ) )
+RETURN COUNTROWS ( FILTER ( c, [orders] > 1 ) )
+Repeat Rate % = DIVIDE ( [Repeat Customers], [Customers] )

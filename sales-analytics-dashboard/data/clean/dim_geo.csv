@@ -1,0 +1,17 @@
+geo_id,region,city
+1,West,Mumbai
+2,West,Ahmedabad
+3,North,Jaipur
+4,West,Pune
+5,North,Lucknow
+6,South,Chennai
+7,East,Bhubaneswar
+8,North,Delhi
+9,East,Patna
+10,East,Kolkata
+11,South,Hyderabad
+12,South,Bengaluru
+13,West,Unknown
+14,North,Unknown
+15,East,Unknown
+16,South,Unknown

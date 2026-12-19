@@ -1,0 +1,7 @@
+{
+  "name": "Sales Dashboard",
+  "dataColors": ["#2F6FB3", "#F2994A", "#8E7CC3", "#6FCF97", "#EB5757", "#56CCF2", "#BDBDBD"],
+  "background": "#FFFFFF",
+  "foreground": "#252423",
+  "tableAccent": "#2F6FB3"
+}

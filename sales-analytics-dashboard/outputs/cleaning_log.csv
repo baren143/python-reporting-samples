@@ -1,0 +1,7 @@
+,value
+rows_raw,6080
+duplicates_removed,80
+bad_dates_removed,0
+quantity_filled_from_amount,60
+missing_city_set_unknown,60
+rows_clean,6000

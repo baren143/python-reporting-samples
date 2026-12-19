@@ -1,0 +1,13 @@
+# generated_at,2026-12-18T09:31:17+00:00
+# total_files_scanned,9
+# total_storage_bytes,17860014
+# duplicate_groups,3
+# wasted_storage_bytes,9180000
+group,sha256,size_bytes,copies_in_group,path
+1,c9e5734d88f82f42c53fab552511c61a3f0edd69038ad5ea4efa010442b3d4db,2400000,3,/tmp/demo1218b/data/backup/photos/beach (1).jpg
+1,c9e5734d88f82f42c53fab552511c61a3f0edd69038ad5ea4efa010442b3d4db,2400000,3,/tmp/demo1218b/data/backup/photos/beach.jpg
+1,c9e5734d88f82f42c53fab552511c61a3f0edd69038ad5ea4efa010442b3d4db,2400000,3,/tmp/demo1218b/data/photos/2025/beach.jpg
+2,0c96e66b880363a7dd3a28bdd221a7da53d12936c6c6be46f99d45cb74b9d46b,4200000,2,/tmp/demo1218b/data/backup/track01.mp3
+2,0c96e66b880363a7dd3a28bdd221a7da53d12936c6c6be46f99d45cb74b9d46b,4200000,2,/tmp/demo1218b/data/music/track01.mp3
+3,38b267f0a3ae347ef67f3bd3eb9fa99bc23b9ccfaf514c2a06a2389c261b066a,180000,2,/tmp/demo1218b/data/documents/invoice_march.pdf
+3,38b267f0a3ae347ef67f3bd3eb9fa99bc23b9ccfaf514c2a06a2389c261b066a,180000,2,/tmp/demo1218b/data/documents/invoice_march_copy.pdf

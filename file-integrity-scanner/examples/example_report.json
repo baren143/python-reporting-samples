@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-18T09:31:17+00:00",
+  "last_scan_root": "/tmp/demo1218b/data",
+  "summary": {
+    "total_files_scanned": 9,
+    "total_storage_bytes": 17860014,
+    "total_storage_human": "17.0 MB",
+    "duplicate_groups": 3,
+    "duplicate_files": 7,
+    "wasted_storage_bytes": 9180000,
+    "wasted_storage_human": "8.8 MB",
+    "errors_in_last_scan": 0
+  },
+  "duplicates": [
+    {
+      "sha256": "c9e5734d88f82f42c53fab552511c61a3f0edd69038ad5ea4efa010442b3d4db",
+      "size_bytes": 2400000,
+      "copies": 3,
+      "wasted_bytes": 4800000,
+      "files": [
+        "/tmp/demo1218b/data/backup/photos/beach (1).jpg",
+        "/tmp/demo1218b/data/backup/photos/beach.jpg",
+        "/tmp/demo1218b/data/photos/2025/beach.jpg"
+      ]
+    },
+    {
+      "sha256": "0c96e66b880363a7dd3a28bdd221a7da53d12936c6c6be46f99d45cb74b9d46b",
+      "size_bytes": 4200000,
+      "copies": 2,
+      "wasted_bytes": 4200000,
+      "files": [
+        "/tmp/demo1218b/data/backup/track01.mp3",
+        "/tmp/demo1218b/data/music/track01.mp3"
+      ]
+    },
+    {
+      "sha256": "38b267f0a3ae347ef67f3bd3eb9fa99bc23b9ccfaf514c2a06a2389c261b066a",
+      "size_bytes": 180000,
+      "copies": 2,
+      "wasted_bytes": 180000,
+      "files": [
+        "/tmp/demo1218b/data/documents/invoice_march.pdf",
+        "/tmp/demo1218b/data/documents/invoice_march_copy.pdf"
+      ]
+    }
+  ]
+}
